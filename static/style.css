@@ -1,0 +1,25 @@
+body{
+
+    background:#f4f4f4;
+}
+
+.coffee-card{
+
+    border-radius:15px;
+
+    padding:20px;
+
+    transition:0.3s;
+
+    margin-bottom:20px;
+}
+
+.coffee-card:hover{
+
+    transform:scale(1.05);
+}
+
+h1{
+
+    color:#6f4e37;
+}
